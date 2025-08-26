@@ -1,0 +1,104 @@
+.succeed {
+  padding: 60px 20px; /* Increased padding for more space */
+  text-align: center;
+}
+
+.baloon {
+  font-size: 19px;
+  font-weight: 500;
+  width: 230px;
+  height: 40px;
+  border-radius: 40px;
+  margin: 0 auto;
+  background: rgb(23, 224, 239);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.hi {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 60px; /* Increased margin */
+}
+
+.hi .highlight {
+  color: rgb(23, 224, 239);
+}
+
+.card-wrapper {
+  display: flex;
+  /* NEW: Use row layout and wrap cards on smaller screens */
+  flex-direction: row;
+  flex-wrap: wrap; 
+  justify-content: center; /* Center the cards in the container */
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px; /* Increased max-width to accommodate row layout */
+  margin: 0 auto;
+}
+
+.number-card {
+  /* NEW: Card takes up a third of the space, minus the gap */
+  flex: 1 1 300px;
+  min-width: 280px; 
+  border-radius: 15px; /* Slightly larger radius */
+  padding: 40px 30px;
+  text-align: center;
+
+  border: 1px solid #cccccd; /* Subtle border */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* A more pronounced shadow */
+
+  /* NEW: Adding smooth transition for hover effect */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* NEW: Interactive hover effect */
+.number-card:hover {
+  transform: translateY(-10px); /* Lifts the card up */
+  box-shadow: 0 10px 25px rgba(23, 224, 239, 0.3); /* Adds a glow effect using the highlight color */
+}
+
+.amount {
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.4;
+  /* NEW: Highlight color for the numbers */
+}
+
+.spec {
+  font-size: 18px;
+  margin-top: 10px;
+  display: block;
+  /* NEW: Make the descriptive text a neutral bright color */
+  color: #a0aec0;
+}
+
+/* ✅ Responsive Styles */
+@media (max-width: 768px) {
+  .succeed {
+    padding: 40px 15px;
+  }
+  .hi {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+
+  .amount {
+    font-size: 32px;
+  }
+
+  .spec {
+    font-size: 16px;
+  }
+
+  .baloon {
+    font-size: 16px;
+    width: 200px;
+    height: 36px;
+  }
+
+  /* The flex-wrap property in .card-wrapper will handle stacking automatically */
+}

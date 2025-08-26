@@ -1,0 +1,69 @@
+.amazon {
+  margin: 80px auto 0 auto;
+  border: 1px solid white;
+  padding: 30px;
+  border-radius: 10px;
+  /* max-width: 1100px; */
+  width: 90%;
+}
+
+.amazon h1 {
+  text-align: center;
+  color: rgb(23, 224, 239);
+  font-size: 46px;
+}
+
+.amazon p {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.amazon form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.amazon form input {
+  background-color: white;
+  padding: 10px;
+  outline: 0;
+  border: 2px solid rgb(23, 224, 239);
+  width: 500px;
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.amazon form button {
+  background-color: rgb(23, 224, 239);
+  border: 2px solid rgb(23, 224, 239);
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Media Query for Tablets and Smaller Screens */
+@media (max-width: 768px) {
+  .amazon h1 {
+    font-size: 36px;
+  }
+
+  .amazon p {
+    font-size: 18px;
+  }
+
+  .amazon form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .amazon form input,
+  .amazon form button {
+    width: 100%;
+    border-radius: 6px;
+  }
+}

@@ -1,0 +1,122 @@
+/*
+  This is the final, working CSS for the sticky scroll effect.
+*/
+
+.steps-section {
+  padding: 100px 20px;
+  font-family: sans-serif;
+}
+
+.steps-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Left Column (Static Text) --- */
+.steps-left-content {
+  position: sticky;
+  top: 150px;
+  height: fit-content;
+  align-self: start;
+}
+
+/* --- Right Column (Scrolling Cards) --- */
+.steps-right-content {
+  /* This is just a container, no styles needed */
+}
+
+/* 
+  THE KEY TO THE EFFECT (Part 1): The Wrapper 
+  This div is INVISIBLE and TALL. It creates the scrollable "runway".
+*/
+.step-wrapper {
+  /* This height is crucial. It determines how much you scroll before the next card appears. */
+  height: 90vh;
+  /* NO MARGIN OR PADDING HERE. This is essential for the overlap. */
+  margin: 0;
+  padding: 0;
+  position: relative; /* Needed for the card to be positioned within it */
+}
+
+/* The last wrapper doesn't need to be as tall */
+.step-wrapper:last-of-type {
+  height: auto;
+  min-height: 40vh;
+}
+
+/* 
+  THE KEY TO THE EFFECT (Part 2): The Card
+  This is the VISIBLE card that sticks to the top.
+*/
+.step-card {
+  position: sticky;
+  /* It sticks 150px from the top */
+  top: 150px;
+
+  /* Card styling */
+  border: 1px solid rgb(23, 224, 239);
+  padding: 2.5rem;
+  border-radius: 1rem;
+}
+
+/* --- General Styling --- */
+.process-button { background-color: white; color: black; border: none; padding: 10px 20px; border-radius: 20px; font-weight: bold; margin-bottom: 2rem; }
+.steps-left-content h1 { font-size: 4rem; font-weight: bold; line-height: 1.1; margin-bottom: 1.5rem; }
+.highlight-text { color: rgb(23, 224, 239); }
+.steps-left-content p { font-size: 1.125rem;  max-width: 450px; }
+.step-icon { color: rgb(23, 224, 239); margin-bottom: 1rem; }
+.step-title { font-size: 1.75rem; font-weight: bold; margin-bottom: 1rem; }
+.step-description { font-size: 1rem;  line-height: 1.6; }
+
+/* --- Mobile View --- */
+@media (max-width: 900px) {
+  .steps-container {
+    grid-template-columns: 1fr; /* Stack columns */
+  }
+  .steps-left-content {
+    position: static; /* Turn off sticky */
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  .step-wrapper {
+    height: auto; /* Turn off the tall runway */
+  }
+  .step-card {
+    position: static; /* Turn off sticky */
+    margin-bottom: 1.5rem; /* ADD space between cards ONLY on mobile */
+  }
+}
+.step-card {
+  position: sticky;
+  top: 150px;
+  border: 1px solid rgb(23, 224, 239);
+  padding: 2.5rem;
+  border-radius: 1rem;
+background: transparent;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+/* Glossy Shine Effect */
+.step-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+  transform: skewX(-20deg);
+}
+
+/* Keyframes for shine animation */
+

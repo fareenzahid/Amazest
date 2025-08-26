@@ -1,0 +1,178 @@
+.Whyus {
+margin-bottom:100px ;}
+
+.Whyus .head {
+  text-align: center;
+}
+
+.why {
+  font-size: 19px;
+  font-weight: 500;
+  width: 100px;
+  height: 30px;
+    background: rgb(23, 224, 239);
+
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  margin: 40px auto 20px;
+}
+
+.H {
+  font-size: 34px;
+  color: rgb(23, 224, 239);
+}
+
+.card-wrapper2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.why-us {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  padding: 20px;
+  box-shadow: 0 4px 8px grey;
+  border-radius: 12px;
+  flex-grow: 1;
+  box-sizing: border-box;
+}
+
+.why-us i {
+  font-size: 25px;
+  color: white;
+  background-color: rgb(23, 224, 239);
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.j {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.k {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.card-wrapper3 {
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.card-wrapper3 .cont{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.data {
+  width: 100%;
+  max-width: 1000px;
+  padding: 40px 20px;
+  box-shadow: 0 4px 8px grey;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: box-shadow 0.4s ease;
+  box-sizing: border-box;
+}
+
+.data:hover {
+  animation: shadowBlink 0.4s ease;
+}
+
+@keyframes shadowBlink {
+  0% {
+    box-shadow: 0 4px 8px grey;
+  }
+  50% {
+    box-shadow: 0 0 25px 5px orange;
+  }
+  100% {
+    box-shadow: 0 4px 8px grey;
+  }
+}
+
+.l {
+  font-size: 32px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.m {
+  font-size: 36px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.n {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* ========== Responsive Styles ========== */
+@media (max-width: 768px) {
+  .H {
+    font-size: 28px;
+  }
+
+  .l {
+    font-size: 26px;
+  }
+
+  .m {
+    font-size: 30px;
+  }
+
+  .n {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .H {
+    font-size: 24px;
+  }
+
+  .why-us {
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  .j {
+    font-size: 18px;
+  }
+
+  .k {
+    font-size: 14px;
+  }
+
+  .l {
+    font-size: 22px;
+    margin-left: 0;
+  }
+
+  .m {
+    font-size: 24px;
+  }
+
+  .n {
+    font-size: 14px;
+  }
+}

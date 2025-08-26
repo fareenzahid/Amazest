@@ -1,0 +1,81 @@
+/* --- Dark Projects Section Container --- */
+.projects-section-dark {
+  padding: 6rem 2rem;
+  position: relative;
+  
+  /* The golden highlight border at the top */
+  border-top: 4px solid transparent;
+  border-image: linear-gradient(90deg, rgb(23, 224, 239), rgb(23, 224, 239)) 1;
+}
+
+/* --- Main Content Layout --- */
+.projects-container-dark {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+}
+
+/* --- Left Column: Text Styling --- */
+.text-content-dark {
+  flex: 2;
+  max-width: 600px;
+}
+
+.projects-heading-dark {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 800;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.2;
+}
+
+.projects-description-dark {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  color: #858688; /* A slightly off-white for better readability */
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* --- Right Column: Stats Styling --- */
+.stats-content-dark {
+  flex: 1;
+  text-align: right;
+}
+
+.stat-number-dark {
+  display: block;
+  font-size: clamp(3.5rem, 7vw, 4.5rem);
+  font-weight: 800;
+  color: rgb(23, 224, 239); /* The golden highlight color */
+  line-height: 1;
+}
+
+.stat-label-dark {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #a0a0a0; /* Muted gray-white for the label */
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 0.5rem;
+}
+
+/* --- Responsive Design for Mobile --- */
+@media (max-width: 768px) {
+  .projects-section-dark {
+    padding: 4rem 1.5rem;
+  }
+  
+  .projects-container-dark {
+    flex-direction: column; /* Stack columns vertically */
+    align-items: flex-start; /* Align everything to the left */
+    text-align: left;
+    gap: 2.5rem;
+  }
+  
+  .stats-content-dark {
+    text-align: left; /* Align stats to the left on mobile */
+  }
+}

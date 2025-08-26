@@ -1,0 +1,51 @@
+.scaled-section {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  padding: 30px 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 420px;
+  gap: 16px;
+  overflow: visible;
+}
+
+.avatars {
+  position: relative;
+  height: 32px;
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid white;
+  position: absolute;
+  object-fit: cover;
+}
+
+.star-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.stars {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.star {
+  color: black;
+  font-size: 14px;
+  margin-right: 2px;
+}
+
+.text-star {
+  font-size: 14px;
+  white-space: nowrap;
+  color: black;
+}

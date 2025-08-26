@@ -1,0 +1,129 @@
+.body {
+  display: flex;
+  margin-top: 50px;
+  justify-content: center;
+  align-items: center;
+  gap: 80px; /* Increased gap slightly for better visual separation */
+  padding: 80px;
+  min-height: 80vh;
+  width: 100%;
+  box-sizing: border-box; /* Ensures padding is included in the width calculation */
+}
+
+.body-left {
+  /* ✅ Using a flex-grow ratio. The text container takes up "2" parts of the available space. */
+  flex: 2;
+  max-width: 550px; /* A safety cap for very wide screens */
+}
+
+.body-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* ✅ The image container takes up "3" parts, making it 1.5x wider than the text. */
+  flex: 3;
+  max-width: 850px; /* A generous max-width to allow the image to become large */
+}
+
+.right-image {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.text,
+.here {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.3s ease;
+  font-size: 62px;
+  font-weight: bold;
+  line-height: 1.2;
+  white-space: nowrap; /* This remains crucial to prevent text from wrapping */
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.body-hand .para {
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.button-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.button {
+  font-size: 18px;
+  font-weight: 500;
+  width: 230px;
+  height: 55px;
+  border-radius: 40px;
+  background: rgb(23, 224, 239);
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border: 2px solid transparent;
+}
+
+.button:hover {
+  background: rgb(27, 175, 185);
+}
+
+.audit-button {
+  background: transparent;
+  border: 2px solid rgb(23, 224, 239);
+  color: #333;
+  box-shadow: none;
+}
+
+.audit-button:hover {
+  background: rgb(23, 224, 239);
+  color: #000;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .body {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    padding: 40px 20px;
+  }
+
+  .body-left,
+  .body-right {
+    /* Reset flex properties for stacking */
+    flex: 1 1 auto;
+    max-width: 100%;
+  }
+
+  .text,
+  .here {
+    white-space: normal; /* Allow text to wrap again on smaller screens */
+    font-size: 48px;
+  }
+
+  .button-container {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .body-hand .para {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
